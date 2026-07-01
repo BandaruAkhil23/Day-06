@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<html xmlns:th="https://www.thymleaf.org">
+<head>
+	<tittle> School Portal</tittle>
+</head>
+
+<body>
+	<h2> School Portal</h2>
+	<a href="/">Home</a>
+	<a href="/about">About</a>
+	<a href="/contact">Contact</a>
+	<a href="/student">Students</a>
+	
+	<hr>
+	
+	<h3 th:text="${tittle}"></h3>
+	<p th:text="${message}"></p>
+	
+	<h4 th:text="${tittle}"></h4>
+	<p>Name: <span th:text="${name}"></span></p>
+	<p>Branch: <span th:text="${branch}"></span></p>
+	<p>Semester: <span th:text="${sem}"></span></p>
+	<p>College: <span th:text="${clg}"></span></p>
+</body>
+</HTML>
